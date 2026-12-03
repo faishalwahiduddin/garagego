@@ -64,6 +64,15 @@ class _MaintenanceScreenState extends ConsumerState<MaintenanceScreen> with Sing
   }
 
   @override
+  void didUpdateWidget(covariant MaintenanceScreen oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    final next = widget.initialTab.clamp(0, 2);
+    if (oldWidget.initialTab != widget.initialTab && _tabController.index != next) {
+      _tabController.animateTo(next);
+    }
+  }
+
+  @override
   void dispose() {
     _tabController.dispose();
     super.dispose();

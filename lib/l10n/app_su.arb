@@ -586,5 +586,11 @@
   "timezoneChanged": "Zona waktos: {zone}",
   "inspectionQuickSubtitle": "Cék kasalametan {count} poin kanggo mudik & sapopoé",
   "inspectionEmptyBody": "Laksanakeun inspéksi {count} poin: ban, rem, oli, lampu, jeung aki.",
-  "deleteVehicleConfirm": "Hapus {name} sareng sadaya catetan servis, BBM, jadwal, sareng dokumenna? Ieu teu tiasa dibolaykeun."
+  "deleteVehicleConfirm": "Hapus {name} sareng sadaya catetan servis, BBM, jadwal, sareng dokumenna? Ieu teu tiasa dibolaykeun.",
+  "demoInspectionNotes": "Kaayaan kandaraan saé pisan; tekenan ban jeung oli mesin idéal.",
+  "demoInspectionTitle": "Pamariksaan Lengkep Sateuacan Lalampahan",
+  "demoRotationNotes": "Tekenan ban disetél 33 psi nganggo nitrogén",
+  "demoRotationTitle": "Rotasi Ban & Spooring Roda",
+  "demoServiceNotes": "Ngaganti saringan oli jeung saringan hawa kabin di béngkél resmi",
+  "demoServiceTitle": "Servis Berkala & Ganti Oli Sintétik 5W-30"
 }

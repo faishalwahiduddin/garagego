@@ -1701,25 +1701,24 @@ class AppLocalizationsSu extends AppLocalizations {
   }
 
   @override
-  String get demoServiceTitle =>
-      'Servis Berkala & Ganti Oli Mesin Sintetik 5W-30';
+  String get demoServiceTitle => 'Servis Berkala & Ganti Oli Sintétik 5W-30';
 
   @override
   String get demoServiceNotes =>
-      'Ganti filter oli & filter AC kabin di bengkel resmi';
+      'Ngaganti saringan oli jeung saringan hawa kabin di béngkél resmi';
 
   @override
-  String get demoRotationTitle => 'Rotasi Ban & Spooring Balancing';
+  String get demoRotationTitle => 'Rotasi Ban & Spooring Roda';
 
   @override
-  String get demoRotationNotes => 'Tekanan ban disetel 33 psi nitrogen';
+  String get demoRotationNotes => 'Tekenan ban disetél 33 psi nganggo nitrogén';
 
   @override
-  String get demoInspectionTitle => 'Inspeksi Lengkap Pra-Roadtrip';
+  String get demoInspectionTitle => 'Pamariksaan Lengkep Sateuacan Lalampahan';
 
   @override
   String get demoInspectionNotes =>
-      'Kondisi kendaraan sangat prima, tekanan ban dan oli mesin dalam kondisi ideal.';
+      'Kaayaan kandaraan saé pisan; tekenan ban jeung oli mesin idéal.';
 
   @override
   String get commercialContactTitle => 'Pamakéan komérsial';

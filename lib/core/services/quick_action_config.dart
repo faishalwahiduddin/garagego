@@ -35,11 +35,37 @@ void wireQuickActionRouter(GoRouter router) {
   });
 }
 
+const Map<String, Map<String, String>> _kQuickActionLabelL10n = {
+  'Garage': {'ar': 'المرآب', 'en': 'Garage', 'es': 'Garaje', 'id': 'Garasi', 'ja': 'ガレージ', 'jv': 'Garasi', 'su': 'Garasi', 'zh': '车库'},
+  'Fuel': {'ar': 'الوقود', 'en': 'Fuel', 'es': 'Combustible', 'id': 'BBM', 'ja': '給油', 'jv': 'BBM', 'su': 'BBM', 'zh': '加油'},
+  'Service': {'ar': 'الصيانة', 'en': 'Service', 'es': 'Servicio', 'id': 'Servis', 'ja': '整備', 'jv': 'Sèrvis', 'su': 'Sérvis', 'zh': '保养'},
+  'Schedule': {'ar': 'الجدول', 'en': 'Schedule', 'es': 'Horario', 'id': 'Jadwal', 'ja': '予定', 'jv': 'Jadwal', 'su': 'Jadwal', 'zh': '日程'},
+};
+
+const Map<String, String> _kSwitchTitleL10n = {'ar': 'شريط الإجراءات السريعة', 'en': 'Quick Actions Bar', 'es': 'Barra de acciones rápidas', 'id': 'Bilah Aksi Cepat', 'ja': 'クイックアクションバー', 'jv': 'Bilah Tumindak Cepet', 'su': 'Bilah Aksi Gancang', 'zh': '快捷操作栏'};
+const Map<String, String> _kSwitchSubtitleL10n = {'ar': 'تثبيت 4 اختصارات في لوحة إشعارات أندرويد', 'en': 'Pin 4 shortcuts in the Android notification shade', 'es': 'Fija 4 accesos directos en el panel de notificaciones de Android', 'id': 'Sematkan 4 pintasan di panel notifikasi Android', 'ja': 'Androidの通知シェードに4つのショートカットを固定', 'jv': 'Semataké 4 pintasan ing panel notifikasi Android', 'su': 'Sematkeun 4 potong kompas di panel béwara Android', 'zh': '在 Android 通知栏固定 4 个快捷方式'};
+
+List<QuickNotifAction> localizedQuickNotifActions(String languageCode) {
+  return kQuickNotifActions
+      .map(
+        (a) => QuickNotifAction(
+          id: a.id,
+          label: _kQuickActionLabelL10n[a.label]?[languageCode] ?? a.label,
+          route: a.route,
+          iconRes: a.iconRes,
+        ),
+      )
+      .toList(growable: false);
+}
+
 /// Shows or hides the 4-action Quick Actions notification bar.
-Future<bool> setQuickActionNotificationEnabled(bool enabled) async {
+Future<bool> setQuickActionNotificationEnabled(
+  bool enabled, {
+  String languageCode = 'en',
+}) async {
   if (enabled) {
     return QuickActionNotificationService.show(
-      actions: kQuickNotifActions,
+      actions: localizedQuickNotifActions(languageCode),
       accentColorArgb: kQuickNotifAccentColor,
     );
   }
@@ -51,12 +77,12 @@ Future<bool> setQuickActionNotificationEnabled(bool enabled) async {
 class QuickActionNotifSwitchTile extends StatefulWidget {
   const QuickActionNotifSwitchTile({
     super.key,
-    this.title = 'Quick Actions Bar',
-    this.subtitle = 'Pin 4 shortcuts in the Android notification shade',
+    this.title,
+    this.subtitle,
   });
 
-  final String title;
-  final String subtitle;
+  final String? title;
+  final String? subtitle;
 
   @override
   State<QuickActionNotifSwitchTile> createState() =>
@@ -66,6 +92,7 @@ class QuickActionNotifSwitchTile extends StatefulWidget {
 class _QuickActionNotifSwitchTileState
     extends State<QuickActionNotifSwitchTile> {
   bool _enabled = false;
+  String? _lastLang;
 
   @override
   void initState() {
@@ -82,16 +109,31 @@ class _QuickActionNotifSwitchTileState
     if (!QuickActionNotificationService.isSupported) {
       return const SizedBox.shrink();
     }
-    return SwitchListTile.adaptive(
-      secondary: const Icon(Icons.bolt_rounded),
-      title: Text(widget.title),
-      subtitle: Text(widget.subtitle),
-      value: _enabled,
-      onChanged: (value) async {
-        final ok = await setQuickActionNotificationEnabled(value);
-        if (!mounted) return;
-        setState(() => _enabled = value && ok);
-      },
+    final lang = Localizations.localeOf(context).languageCode;
+    if (_enabled && _lastLang != null && _lastLang != lang) {
+      setQuickActionNotificationEnabled(true, languageCode: lang);
+    }
+    _lastLang = lang;
+    final title = widget.title ?? _kSwitchTitleL10n[lang] ?? 'Quick Actions Bar';
+    final subtitle = widget.subtitle ??
+        _kSwitchSubtitleL10n[lang] ??
+        'Pin 4 shortcuts in the Android notification shade';
+    return Material(
+      type: MaterialType.transparency,
+      child: SwitchListTile.adaptive(
+        secondary: const Icon(Icons.bolt_rounded),
+        title: Text(title),
+        subtitle: Text(subtitle),
+        value: _enabled,
+        onChanged: (value) async {
+          final ok = await setQuickActionNotificationEnabled(
+            value,
+            languageCode: lang,
+          );
+          if (!mounted) return;
+          setState(() => _enabled = value && ok);
+        },
+      ),
     );
   }
 }

@@ -749,54 +749,12 @@ class SettingsScreen extends ConsumerWidget {
                     l10n.aboutPackageId,
                     AppConstants.packageId,
                   ),
-                  Divider(color: context.borderColor, height: 20),
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    children: [
-                      Text(
-                        l10n.licenseUsageTitle,
-                        style: TextStyle(
-                          fontSize: 13,
-                          fontWeight: FontWeight.bold,
-                          color: context.textPrimary,
-                        ),
-                      ),
-                      Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 8,
-                          vertical: 3,
-                        ),
-                        decoration: BoxDecoration(
-                          color: AppColors.primary.withValues(alpha: 0.12),
-                          borderRadius: BorderRadius.circular(8),
-                          border: Border.all(
-                            color: AppColors.primary.withValues(alpha: 0.3),
-                          ),
-                        ),
-                        child: Text(
-                          l10n.licenseUsageBadgeText,
-                          style: TextStyle(
-                            fontSize: 11,
-                            fontWeight: FontWeight.bold,
-                            color: context.readable(AppColors.primary),
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 6),
-                  Text(
-                    l10n.licenseUsageNotice,
-                    style: TextStyle(
-                      fontSize: 12,
-                      color: context.textSecondary,
-                      height: 1.4,
-                    ),
-                  ),
                 ],
               ),
             ),
           ),
+          const SizedBox(height: 10),
+          const UsageLicenseCard(),
           const SizedBox(height: 10),
           CommercialContactCards(appName: kAppBrandName),
           const SizedBox(height: 32),

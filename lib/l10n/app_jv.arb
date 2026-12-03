@@ -586,5 +586,11 @@
   "timezoneChanged": "Zona wektu: {zone}",
   "inspectionQuickSubtitle": "Cek keslametan {count} poin kanggo mudik & saben dina",
   "inspectionEmptyBody": "Tindakna inspeksi {count} poin: ban, rem, oli, lampu, lan aki.",
-  "deleteVehicleConfirm": "Busak {name} sakabehe cathetan servis, BBM, jadwal, lan dokumene? Iki ora bisa dibatalke."
+  "deleteVehicleConfirm": "Busak {name} sakabehe cathetan servis, BBM, jadwal, lan dokumene? Iki ora bisa dibatalke.",
+  "demoInspectionNotes": "Kondisi kendaraan apik banget; tekanan ban lan oli mesin ideal.",
+  "demoInspectionTitle": "Priksa Lengkap Sadurunge Lelungan",
+  "demoRotationNotes": "Tekanan ban disetel 33 psi nganggo nitrogen",
+  "demoRotationTitle": "Rotasi Ban & Spooring Roda",
+  "demoServiceNotes": "Ganti saringan oli lan saringan hawa kabin ing bengkel resmi",
+  "demoServiceTitle": "Servis Berkala & Ganti Oli Sintetik 5W-30"
 }

@@ -653,8 +653,10 @@ class GarageDashboardScreen extends ConsumerWidget {
                         // 2. High-Density Metric Grid
                         StaggerFadeIn(
                           index: 2,
-                          child: Row(
-                            children: [
+                          child: IntrinsicHeight(
+                            child: Row(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
                               Expanded(
                                 child: _buildMetricCard(
                                   context: context,
@@ -680,11 +682,14 @@ class GarageDashboardScreen extends ConsumerWidget {
                             ],
                           ),
                         ),
+                        ),
                         const SizedBox(height: 10),
                         StaggerFadeIn(
                           index: 3,
-                          child: Row(
-                            children: [
+                          child: IntrinsicHeight(
+                            child: Row(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
                               Expanded(
                                 child: _buildMetricCard(
                                   context: context,
@@ -711,6 +716,7 @@ class GarageDashboardScreen extends ConsumerWidget {
                               ),
                             ],
                           ),
+                        ),
                         ),
                         const SizedBox(height: 14),
 

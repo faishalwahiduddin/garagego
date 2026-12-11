@@ -41,8 +41,6 @@ Banyak aplikasi kendaraan minta daftar akun, penuh iklan, atau mengunci fitur di
 
 Mulai dari kendaraan contoh, lalu tambahkan motor atau mobilmu sendiri.
 
-Bagian dari aplikasi faishal.id.
-
 </details>
 
 **Release notes** — versionCode 18 (60/500)
@@ -94,8 +92,6 @@ Why GarageGo
 Popular car apps push accounts, ads or paid tiers. GarageGo has no account, no ads and no trackers, works offline, and keeps your plates and costs on your phone. A clean service record also helps when you sell the car or bike.
 
 Start with the sample vehicle, then add your own.
-
-Part of the faishal.id apps.
 
 </details>
 
@@ -149,8 +145,6 @@ GarageGo سجل صيانة السيارة والدراجة النارية على
 
 ابدأ بالمركبة التجريبية، ثم أضف مركبتك.
 
-جزء من تطبيقات faishal.id.
-
 </details>
 
 **Release notes** — versionCode 18 (39/500)
@@ -202,8 +196,6 @@ GarageGoが選ばれる理由
 人気のカーアプリの多くは、アカウント登録や広告、有料プランが前提です。GarageGoはアカウント不要、広告なし、トラッカーなしで、オフラインでも使えます。ナンバーや費用のデータはお使いのスマートフォンの中だけに保存されます。整備記録をきちんと残しておけば、車やバイクを売るときにも安心です。
 
 まずはサンプルの車両で試してから、ご自身の車両を追加してください。
-
-faishal.idアプリの一つです。
 
 </details>
 
@@ -257,8 +249,6 @@ GarageGo 是一款汽车和摩托车保养记录应用。每次保养、每次�
 
 先用示例车辆试一试，再添加你自己的车。
 
-faishal.id 应用之一。
-
 </details>
 
 **Release notes** — versionCode 18 (15/500)
@@ -311,8 +301,6 @@ Las apps de coche más conocidas piden cuenta, meten anuncios o bloquean funcion
 
 Empieza con el vehículo de ejemplo y luego añade el tuyo.
 
-Forma parte de las apps de faishal.id.
-
 </details>
 
 **Release notes** — versionCode 18 (51/500)
@@ -329,4 +317,3 @@ Forma parte de las apps de faishal.id.
 2. **Mantenimiento** — Servicio, aceite e impuestos
 3. **Combustible** — Registra consumos y kilometraje
 4. **Sin conexión** — Sin anuncios y datos locales
-

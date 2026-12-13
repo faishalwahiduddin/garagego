@@ -16,3 +16,5 @@ Por qué GarageGo
 Las apps de coche más conocidas piden cuenta, meten anuncios o bloquean funciones tras una suscripción. GarageGo no tiene cuenta, ni anuncios, ni rastreadores, funciona sin conexión y tus matrículas y gastos se quedan en tu móvil. Un historial de mantenimiento ordenado también ayuda al vender el coche o la moto.
 
 Empieza con el vehículo de ejemplo y luego añade el tuyo.
+
+Desarrollado por faishal.id.

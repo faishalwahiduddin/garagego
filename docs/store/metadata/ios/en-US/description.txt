@@ -16,3 +16,5 @@ Why GarageGo
 Popular car apps push accounts, ads or paid tiers. GarageGo has no account, no ads and no trackers, works offline, and keeps your plates and costs on your phone. A clean service record also helps when you sell the car or bike.
 
 Start with the sample vehicle, then add your own.
+
+Developed by faishal.id.

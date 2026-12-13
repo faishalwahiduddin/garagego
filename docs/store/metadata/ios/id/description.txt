@@ -16,3 +16,5 @@ Kenapa GarageGo
 Banyak aplikasi kendaraan minta daftar akun, penuh iklan, atau mengunci fitur di versi berbayar. GarageGo tanpa akun, tanpa iklan, tanpa pelacak, bisa dipakai offline, dan data pelat serta biaya tetap di HP kamu. Riwayat servis yang rapi juga bikin harga jual motor atau mobil lebih meyakinkan.
 
 Mulai dari kendaraan contoh, lalu tambahkan motor atau mobilmu sendiri.
+
+Dikembangkan oleh faishal.id.

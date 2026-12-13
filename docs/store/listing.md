@@ -41,6 +41,8 @@ Banyak aplikasi kendaraan minta daftar akun, penuh iklan, atau mengunci fitur di
 
 Mulai dari kendaraan contoh, lalu tambahkan motor atau mobilmu sendiri.
 
+Dikembangkan oleh faishal.id.
+
 </details>
 
 **Release notes** — versionCode 18 (60/500)
@@ -92,6 +94,8 @@ Why GarageGo
 Popular car apps push accounts, ads or paid tiers. GarageGo has no account, no ads and no trackers, works offline, and keeps your plates and costs on your phone. A clean service record also helps when you sell the car or bike.
 
 Start with the sample vehicle, then add your own.
+
+Developed by faishal.id.
 
 </details>
 
@@ -145,6 +149,8 @@ GarageGo سجل صيانة السيارة والدراجة النارية على
 
 ابدأ بالمركبة التجريبية، ثم أضف مركبتك.
 
+من تطوير faishal.id.
+
 </details>
 
 **Release notes** — versionCode 18 (39/500)
@@ -196,6 +202,8 @@ GarageGoが選ばれる理由
 人気のカーアプリの多くは、アカウント登録や広告、有料プランが前提です。GarageGoはアカウント不要、広告なし、トラッカーなしで、オフラインでも使えます。ナンバーや費用のデータはお使いのスマートフォンの中だけに保存されます。整備記録をきちんと残しておけば、車やバイクを売るときにも安心です。
 
 まずはサンプルの車両で試してから、ご自身の車両を追加してください。
+
+開発元：faishal.id
 
 </details>
 
@@ -249,6 +257,8 @@ GarageGo 是一款汽车和摩托车保养记录应用。每次保养、每次�
 
 先用示例车辆试一试，再添加你自己的车。
 
+由 faishal.id 开发。
+
 </details>
 
 **Release notes** — versionCode 18 (15/500)
@@ -300,6 +310,8 @@ Por qué GarageGo
 Las apps de coche más conocidas piden cuenta, meten anuncios o bloquean funciones tras una suscripción. GarageGo no tiene cuenta, ni anuncios, ni rastreadores, funciona sin conexión y tus matrículas y gastos se quedan en tu móvil. Un historial de mantenimiento ordenado también ayuda al vender el coche o la moto.
 
 Empieza con el vehículo de ejemplo y luego añade el tuyo.
+
+Desarrollado por faishal.id.
 
 </details>
 

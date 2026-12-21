@@ -66,6 +66,15 @@ class AppLocalizationsAr extends AppLocalizations {
   String get localeSpanish => 'الإسبانية';
 
   @override
+  String get localeGerman => 'Deutsch';
+
+  @override
+  String get localeFrench => 'Français';
+
+  @override
+  String get localePolish => 'Polski';
+
+  @override
   String get about => 'حول';
 
   @override
@@ -343,7 +352,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get biayaKm => 'التكلفة / كم';
 
   @override
-  String get biayaTotalRp => 'التكلفة الإجمالية (Rp)';
+  String get biayaTotalRp => 'التكلفة الإجمالية';
 
   @override
   String get biayaPerKm => 'التكلفة لكل كم';
@@ -462,7 +471,7 @@ class AppLocalizationsAr extends AppLocalizations {
       'تصدير جميع سجلات تعبئة الوقود بتنسيق CSV';
 
   @override
-  String get estimasiBiayaPremiRp => 'التكلفة / القسط التقديري (Rp)';
+  String get estimasiBiayaPremiRp => 'التكلفة / القسط التقديري';
 
   @override
   String get gantiPelat5Th => 'تجديد اللوحة / الفحص (5 سنوات)';
@@ -471,7 +480,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get garasiMasihKosong => 'الكراج فارغ حالياً';
 
   @override
-  String get hargaSatuanRpLiter => 'سعر الوحدة (Rp/لتر)';
+  String get hargaSatuanRpLiter => 'سعر الوحدة (/لتر)';
 
   @override
   String get hasilCeklisInspeksiBerhasilDis => 'تم حفظ نتائج الفحص بنجاح!';
@@ -757,7 +766,7 @@ class AppLocalizationsAr extends AppLocalizations {
       'هذا الإجراء سيحذف كافة السجلات ويعيد البيانات النموذجية الأولية.';
 
   @override
-  String get totalBiayaRp => 'التكلفة الإجمالية (Rp)';
+  String get totalBiayaRp => 'التكلفة الإجمالية';
 
   @override
   String get totalBiayaTco => 'التكلفة الإجمالية للملكية (TCO)';

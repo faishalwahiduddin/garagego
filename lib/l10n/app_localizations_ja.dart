@@ -66,6 +66,15 @@ class AppLocalizationsJa extends AppLocalizations {
   String get localeSpanish => 'スペイン語';
 
   @override
+  String get localeGerman => 'Deutsch';
+
+  @override
+  String get localeFrench => 'Français';
+
+  @override
+  String get localePolish => 'Polski';
+
+  @override
   String get about => 'アプリについて';
 
   @override

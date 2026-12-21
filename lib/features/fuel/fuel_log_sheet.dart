@@ -5,6 +5,8 @@ import 'package:intl/intl.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/constants/fuel_brands.dart';
 import '../../core/constants/units.dart';
+import '../../core/ml/garage_ocr_parser.dart';
+import '../../core/ml/platform_ml_bridge.dart';
 import '../../core/models/vehicle.dart';
 import '../../core/providers/app_providers.dart';
 import '../../core/providers/timezone_provider.dart';
@@ -73,6 +75,34 @@ class _FuelLogSheetState extends ConsumerState<FuelLogSheet> {
     // A legacy value outside the list would crash the dropdown.
     _fuelType = FuelBrands.all.contains(type) ? type : FuelBrands.defaultBrand;
     _date = log?.date ?? AppTimeZone.nowUtc();
+  }
+
+  Future<void> _scanFuelReceipt() async {
+    try {
+      final rawText = await PlatformMlBridge.instance.scanAndRecognizeText();
+      if (rawText == null || rawText.trim().isEmpty || !mounted) return;
+      final parsed = GarageOcrParser.parseFuelReceipt(rawText);
+      if (parsed.isEmpty) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('Detail struk BBM tidak terbaca otomatis.')),
+        );
+        return;
+      }
+      setState(() {
+        if (parsed.liters != null) _liters.text = parsed.liters!.toStringAsFixed(2);
+        if (parsed.pricePerLiter != null) _price.text = '${parsed.pricePerLiter}';
+        if (parsed.station != null) _station.text = parsed.station!;
+      });
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Struk BBM berhasil dibaca otomatis.')),
+      );
+    } catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text('Gagal scan struk: $e')),
+        );
+      }
+    }
   }
 
   @override
@@ -186,6 +216,14 @@ class _FuelLogSheetState extends ConsumerState<FuelLogSheet> {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+              if (PlatformMlBridge.instance.isSupported) ...[
+                OutlinedButton.icon(
+                  onPressed: _scanFuelReceipt,
+                  icon: const Icon(Icons.receipt_long_outlined, size: 18),
+                  label: const Text('Scan Struk BBM (Auto-Fill)'),
+                ),
+                const SizedBox(height: 12),
+              ],
               EntryDateField(
                 label: l10n.fuelDate,
                 instant: _date,

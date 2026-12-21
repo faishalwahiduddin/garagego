@@ -66,6 +66,15 @@ class AppLocalizationsZh extends AppLocalizations {
   String get localeSpanish => '西班牙语';
 
   @override
+  String get localeGerman => 'Deutsch';
+
+  @override
+  String get localeFrench => 'Français';
+
+  @override
+  String get localePolish => 'Polski';
+
+  @override
   String get about => '关于';
 
   @override
@@ -338,7 +347,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get biayaKm => '每公里费用';
 
   @override
-  String get biayaTotalRp => '总费用 (Rp)';
+  String get biayaTotalRp => '总费用';
 
   @override
   String get biayaPerKm => '每公里花费';
@@ -444,7 +453,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get eksporSeluruhPengisianBbmKeFor => '将所有加油记录导出为CSV表格格式';
 
   @override
-  String get estimasiBiayaPremiRp => '预估费用 / 保费 (Rp)';
+  String get estimasiBiayaPremiRp => '预估费用 / 保费';
 
   @override
   String get gantiPelat5Th => '5年年审换牌';
@@ -453,7 +462,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get garasiMasihKosong => '车库暂无车辆';
 
   @override
-  String get hargaSatuanRpLiter => '单价 (Rp/升)';
+  String get hargaSatuanRpLiter => '单价（每升）';
 
   @override
   String get hasilCeklisInspeksiBerhasilDis => '安全检查结果已保存！';
@@ -726,7 +735,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get tindakanIniAkanMengosongkanSem => '此操作将清除所有记录并恢复初始演示车库数据。';
 
   @override
-  String get totalBiayaRp => '总费用 (Rp)';
+  String get totalBiayaRp => '总费用';
 
   @override
   String get totalBiayaTco => '总拥有成本 (TCO)';

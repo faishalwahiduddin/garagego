@@ -3,11 +3,14 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../l10n/app_localizations.dart';
 import '../../l10n/app_localizations_ar.dart';
+import '../../l10n/app_localizations_de.dart';
 import '../../l10n/app_localizations_en.dart';
 import '../../l10n/app_localizations_es.dart';
+import '../../l10n/app_localizations_fr.dart';
 import '../../l10n/app_localizations_id.dart';
 import '../../l10n/app_localizations_ja.dart';
 import '../../l10n/app_localizations_jv.dart';
+import '../../l10n/app_localizations_pl.dart';
 import '../../l10n/app_localizations_su.dart';
 import '../../l10n/app_localizations_zh.dart';
 import 'locale_provider.dart';
@@ -33,6 +36,12 @@ AppLocalizations localizationsFor(Locale locale) {
       return AppLocalizationsJa();
     case 'es':
       return AppLocalizationsEs();
+    case 'de':
+      return AppLocalizationsDe();
+    case 'fr':
+      return AppLocalizationsFr();
+    case 'pl':
+      return AppLocalizationsPl();
     default:
       return AppLocalizationsId();
   }

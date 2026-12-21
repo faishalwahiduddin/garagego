@@ -66,6 +66,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get localeSpanish => 'Español';
 
   @override
+  String get localeGerman => 'Deutsch';
+
+  @override
+  String get localeFrench => 'Français';
+
+  @override
+  String get localePolish => 'Polski';
+
+  @override
   String get about => 'About';
 
   @override
@@ -343,7 +352,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get biayaKm => 'Cost / KM';
 
   @override
-  String get biayaTotalRp => 'Total Cost (Rp)';
+  String get biayaTotalRp => 'Total Cost';
 
   @override
   String get biayaPerKm => 'Cost per KM';
@@ -461,7 +470,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Export all fuel fill-up logs to CSV spreadsheet format';
 
   @override
-  String get estimasiBiayaPremiRp => 'Estimated Cost / Premium (Rp)';
+  String get estimasiBiayaPremiRp => 'Estimated Cost / Premium';
 
   @override
   String get gantiPelat5Th => '5-Year Plate Renewal';
@@ -470,7 +479,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get garasiMasihKosong => 'Garage is Empty';
 
   @override
-  String get hargaSatuanRpLiter => 'Unit Price (Rp/Liter)';
+  String get hargaSatuanRpLiter => 'Unit Price (/Liter)';
 
   @override
   String get hasilCeklisInspeksiBerhasilDis =>
@@ -760,7 +769,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'This action will clear all records and restore initial sample garage data.';
 
   @override
-  String get totalBiayaRp => 'Total Cost (Rp)';
+  String get totalBiayaRp => 'Total Cost';
 
   @override
   String get totalBiayaTco => 'Total Cost of Ownership (TCO)';
@@ -991,7 +1000,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get docTypeLicense => 'Driver\'s Licence';
 
   @override
-  String get docTypeTitle => 'Vehicle Title (BPKB)';
+  String get docTypeTitle => 'Vehicle Title';
 
   @override
   String get docTypeOther => 'Other Document';

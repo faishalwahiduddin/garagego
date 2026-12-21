@@ -66,6 +66,15 @@ class AppLocalizationsEs extends AppLocalizations {
   String get localeSpanish => 'Español';
 
   @override
+  String get localeGerman => 'Deutsch';
+
+  @override
+  String get localeFrench => 'Français';
+
+  @override
+  String get localePolish => 'Polski';
+
+  @override
   String get about => 'Acerca de';
 
   @override
@@ -344,7 +353,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get biayaKm => 'Coste / km';
 
   @override
-  String get biayaTotalRp => 'Coste Total (Rp)';
+  String get biayaTotalRp => 'Coste Total';
 
   @override
   String get biayaPerKm => 'Coste por km';
@@ -467,7 +476,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Exportar todos los repostajes a formato CSV';
 
   @override
-  String get estimasiBiayaPremiRp => 'Coste / Prima Estimada (Rp)';
+  String get estimasiBiayaPremiRp => 'Coste / Prima Estimada';
 
   @override
   String get gantiPelat5Th => 'Renovación Matrícula / ITV (5 Años)';
@@ -476,7 +485,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get garasiMasihKosong => 'El Garaje Está Vacío';
 
   @override
-  String get hargaSatuanRpLiter => 'Precio Unitario (Rp/Litro)';
+  String get hargaSatuanRpLiter => 'Precio Unitario (/Litro)';
 
   @override
   String get hasilCeklisInspeksiBerhasilDis =>
@@ -768,7 +777,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Esta acción borrará todos los registros y restaurará los datos de ejemplo iniciales del garaje.';
 
   @override
-  String get totalBiayaRp => 'Coste Total (Rp)';
+  String get totalBiayaRp => 'Coste Total';
 
   @override
   String get totalBiayaTco => 'Coste Total de Propiedad (TCO)';

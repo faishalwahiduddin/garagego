@@ -8,6 +8,8 @@
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
 	<string>GarageGo</string>
+	<key>NSCameraUsageDescription</key>
+	<string>GarageGo requires camera access to scan vehicle documents and fuel receipts on-device.</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>

@@ -3,6 +3,8 @@ import 'package:flutter/services.dart';
 import 'package:garagego/l10n/app_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
+import '../../core/ml/garage_ocr_parser.dart';
+import '../../core/ml/platform_ml_bridge.dart';
 import '../../core/theme/app_motion.dart';
 import '../../core/models/vehicle.dart';
 import '../../core/providers/app_providers.dart';
@@ -48,6 +50,34 @@ class _AddVehicleSheetState extends ConsumerState<AddVehicleSheet> {
     );
     if (picked != null) {
       setState(() => _taxDueDate = picked);
+    }
+  }
+
+  Future<void> _scanStnk() async {
+    try {
+      final rawText = await PlatformMlBridge.instance.scanAndRecognizeText();
+      if (rawText == null || rawText.trim().isEmpty || !mounted) return;
+      final parsed = GarageOcrParser.parseStnk(rawText);
+      if (parsed.isEmpty) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('Data STNK tidak terbaca otomatis. Silakan isi manual.')),
+        );
+        return;
+      }
+      setState(() {
+        if (parsed.plateNumber != null) _plateController.text = parsed.plateNumber!;
+        if (parsed.manufactureYear != null) _yearController.text = '${parsed.manufactureYear}';
+        if (parsed.taxDueDate != null) _taxDueDate = parsed.taxDueDate!;
+      });
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Data STNK berhasil diisi otomatis dari hasil scan.')),
+      );
+    } catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text('Gagal scan STNK: $e')),
+        );
+      }
     }
   }
 
@@ -139,6 +169,14 @@ class _AddVehicleSheetState extends ConsumerState<AddVehicleSheet> {
                 ],
               ),
               const SizedBox(height: 16),
+              if (PlatformMlBridge.instance.isSupported) ...[
+                OutlinedButton.icon(
+                  onPressed: _scanStnk,
+                  icon: const Icon(Icons.document_scanner_outlined, size: 18),
+                  label: const Text('Scan STNK (Auto-Fill)'),
+                ),
+                const SizedBox(height: 12),
+              ],
 
               // Type Selector Cards
               Row(

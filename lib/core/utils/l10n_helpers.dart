@@ -11,6 +11,9 @@ String languageName(String code, AppLocalizations l10n) {
     'zh' => l10n.localeChinese,
     'ja' => l10n.localeJapanese,
     'es' => l10n.localeSpanish,
+    'de' => l10n.localeGerman,
+    'fr' => l10n.localeFrench,
+    'pl' => l10n.localePolish,
     _ => code,
   };
 }

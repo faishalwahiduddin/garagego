@@ -34,6 +34,9 @@ const kZoneSingapore = 'Asia/Singapore';
 const kZoneKualaLumpur = 'Asia/Kuala_Lumpur';
 const kZoneDubai = 'Asia/Dubai';
 const kZoneLondon = 'Europe/London';
+const kZoneBerlin = 'Europe/Berlin';
+const kZoneParis = 'Europe/Paris';
+const kZoneWarsaw = 'Europe/Warsaw';
 const kZoneNewYork = 'America/New_York';
 const kZoneUtc = 'Etc/UTC';
 
@@ -70,6 +73,9 @@ const List<({String iana, String? shortLabel})> kCuratedZones = [
   (iana: kZoneKualaLumpur, shortLabel: null),
   (iana: kZoneDubai, shortLabel: null),
   (iana: kZoneLondon, shortLabel: null),
+  (iana: kZoneBerlin, shortLabel: null),
+  (iana: kZoneParis, shortLabel: null),
+  (iana: kZoneWarsaw, shortLabel: null),
   (iana: kZoneNewYork, shortLabel: null),
   (iana: kZoneUtc, shortLabel: null),
 ];

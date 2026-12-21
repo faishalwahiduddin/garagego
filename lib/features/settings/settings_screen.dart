@@ -33,6 +33,9 @@ class SettingsScreen extends ConsumerWidget {
     'zh',
     'ja',
     'es',
+    'de',
+    'fr',
+    'pl',
   ];
 
   Future<void> _exportBackupFile(BuildContext context, WidgetRef ref) async {

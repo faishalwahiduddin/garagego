@@ -64,7 +64,7 @@ void main() {
     expect(find.text('Total Cost of Ownership (TCO)'), findsNWidgets(2));
   });
 
-  testWidgets('AppLocalizations loads all 8 supported locales with complete translations', (WidgetTester tester) async {
+  testWidgets('AppLocalizations loads all 11 supported locales with complete translations', (WidgetTester tester) async {
     const expectedWords = {
       'id': {'garage': 'Garasi', 'quick': 'Aksi Cepat'},
       'en': {'garage': 'Garage', 'quick': 'Quick Actions'},
@@ -74,6 +74,9 @@ void main() {
       'ar': {'garage': 'المرآب', 'quick': 'إجراءات سريعة'},
       'jv': {'garage': 'Garasi', 'quick': 'Tumindak Cepet'},
       'su': {'garage': 'Garasi', 'quick': 'Tindakan Gancang'},
+      'de': {'garage': 'Garage', 'quick': 'Schnellaktionen'},
+      'fr': {'garage': 'Garage', 'quick': 'Actions rapides'},
+      'pl': {'garage': 'Garaż', 'quick': 'Szybkie akcje'},
     };
 
     for (final locale in supportedLocales) {

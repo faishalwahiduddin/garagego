@@ -36,7 +36,7 @@ class GarageDashboardScreen extends ConsumerWidget {
 
   void _showQuickActions(BuildContext context, WidgetRef ref, Vehicle? active) {
     final l10n = AppLocalizations.of(context)!;
-    showSpringSheet(
+    showSpringSheet<void>(
       context: context,
       dismissOffset: 520,
       // showSpringSheet floats on a Cupertino popup, which supplies neither a
@@ -97,7 +97,7 @@ class GarageDashboardScreen extends ConsumerWidget {
                     subtitle: l10n.setPengingatBerkalaGantiPartKm,
                     onTap: () {
                       Navigator.pop(ctx);
-                      showFleetSheet(
+                      showFleetSheet<void>(
                         context: context,
                         useRootNavigator: true,
                         isScrollControlled: true,
@@ -117,7 +117,7 @@ class GarageDashboardScreen extends ConsumerWidget {
                     ),
                     onTap: () {
                       Navigator.pop(ctx);
-                      showFleetSheet(
+                      showFleetSheet<void>(
                         context: context,
                         useRootNavigator: true,
                         isScrollControlled: true,
@@ -150,7 +150,7 @@ class GarageDashboardScreen extends ConsumerWidget {
                   subtitle: l10n.mobilAtauMotorKeluargaBaru,
                   onTap: () {
                     Navigator.pop(ctx);
-                    showFleetSheet(
+                    showFleetSheet<void>(
                       context: context,
                       useRootNavigator: true,
                       isScrollControlled: true,
@@ -219,7 +219,7 @@ class GarageDashboardScreen extends ConsumerWidget {
       'id_ID',
     ).format(v.currentOdometer);
 
-    showDialog(
+    showDialog<void>(
       context: context,
       builder: (ctx) => AlertDialog(
         backgroundColor: context.cardBg,
@@ -376,7 +376,7 @@ class GarageDashboardScreen extends ConsumerWidget {
               ),
               tooltip: l10n.tambahKendaraan,
               onPressed: () {
-                showFleetSheet(
+                showFleetSheet<void>(
                   context: context,
                   useRootNavigator: true,
                   isScrollControlled: true,
@@ -464,7 +464,7 @@ class GarageDashboardScreen extends ConsumerWidget {
                       scale: 0.97,
                       child: ElevatedButton.icon(
                         onPressed: () {
-                          showFleetSheet(
+                          showFleetSheet<void>(
                             context: context,
                             useRootNavigator: true,
                             isScrollControlled: true,

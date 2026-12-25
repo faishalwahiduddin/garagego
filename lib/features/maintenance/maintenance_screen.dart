@@ -366,7 +366,7 @@ class _MaintenanceScreenState extends ConsumerState<MaintenanceScreen> with Sing
                       SnackBar(content: Text(l10n.rekomendasiPabrikBerhasilDimuat(active.type.getLocalizedLabel(context)))),
                     );
                   } else if (val == 'add') {
-                    showFleetSheet(
+                    showFleetSheet<void>(
                       context: context,
                       useRootNavigator: true,
                       isScrollControlled: true,
@@ -471,7 +471,7 @@ class _MaintenanceScreenState extends ConsumerState<MaintenanceScreen> with Sing
                         schedule: item,
                         currentOdometer: active.currentOdometer,
                         lastDoneLabel: AppTimeZone.formatDate(item.lastPerformedDate, loc, locale: localeCode),
-                        onEdit: () => showFleetSheet(
+                        onEdit: () => showFleetSheet<void>(
                           context: context,
                           useRootNavigator: true,
                           isScrollControlled: true,
@@ -682,7 +682,7 @@ class _MaintenanceScreenState extends ConsumerState<MaintenanceScreen> with Sing
                 scale: 0.97,
                 child: ElevatedButton.icon(
                   onPressed: () {
-                    showFleetSheet(
+                    showFleetSheet<void>(
                       context: context,
                       useRootNavigator: true,
                       isScrollControlled: true,
@@ -733,7 +733,7 @@ class _MaintenanceScreenState extends ConsumerState<MaintenanceScreen> with Sing
                         scale: 0.97,
                         child: ElevatedButton.icon(
                           onPressed: () {
-                            showFleetSheet(
+                            showFleetSheet<void>(
                               context: context,
                               useRootNavigator: true,
                               isScrollControlled: true,

@@ -1,6 +1,10 @@
 include: package:flutter_lints/flutter.yaml
 
 analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
   exclude:
     - ".agents/**"
     - "skills/**"
@@ -12,3 +16,5 @@ linter:
   rules:
     # avoid_print: false
     # prefer_single_quotes: true
+    avoid_dynamic_calls: true
+    unawaited_futures: true

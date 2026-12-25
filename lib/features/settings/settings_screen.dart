@@ -96,7 +96,7 @@ class SettingsScreen extends ConsumerWidget {
     String csvData,
   ) {
     final l10n = AppLocalizations.of(context)!;
-    showDialog(
+    showDialog<void>(
       context: context,
       builder: (ctx) => AlertDialog(
         backgroundColor: context.cardBg,
@@ -203,7 +203,7 @@ class SettingsScreen extends ConsumerWidget {
               ),
               TextButton.icon(
                 onPressed: () {
-                  showFleetSheet(
+                  showFleetSheet<void>(
                     context: context,
                     useRootNavigator: true,
                     isScrollControlled: true,
@@ -852,7 +852,7 @@ class SettingsScreen extends ConsumerWidget {
 
   void _showTimezoneModal(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context)!;
-    showSpringSheet(
+    showSpringSheet<void>(
       context: context,
       dismissOffset: 520,
       builder: (ctx) {
@@ -981,7 +981,7 @@ class SettingsScreen extends ConsumerWidget {
     Locale currentLocale,
   ) {
     final l10n = AppLocalizations.of(context)!;
-    showSpringSheet(
+    showSpringSheet<void>(
       context: context,
       dismissOffset: 480,
       builder: (ctx) {

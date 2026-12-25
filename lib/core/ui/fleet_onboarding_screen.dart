@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/cupertino.dart';
@@ -171,7 +172,7 @@ class _FleetOnboardingScreenState extends State<FleetOnboardingScreen>
   }
 
   Future<void> _complete() async {
-    HapticFeedback.mediumImpact();
+    unawaited(HapticFeedback.mediumImpact());
     final custom = widget.onComplete;
     if (custom != null) {
       await custom();

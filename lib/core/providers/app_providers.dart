@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../l10n/app_localizations.dart';
 import '../models/vehicle.dart';
@@ -28,7 +30,7 @@ class VehiclesNotifier extends Notifier<List<Vehicle>> {
     final storage = ref.read(localStorageServiceProvider);
     await storage.saveVehicles(state);
     if (state.length == 1) {
-      ref.read(activeVehicleIdProvider.notifier).setActiveId(vehicle.id);
+      unawaited(ref.read(activeVehicleIdProvider.notifier).setActiveId(vehicle.id));
     }
   }
 
@@ -54,7 +56,7 @@ class VehiclesNotifier extends Notifier<List<Vehicle>> {
 
     final activeId = ref.read(activeVehicleIdProvider);
     if (activeId == id && state.isNotEmpty) {
-      ref.read(activeVehicleIdProvider.notifier).setActiveId(state.first.id);
+      unawaited(ref.read(activeVehicleIdProvider.notifier).setActiveId(state.first.id));
     }
   }
 }

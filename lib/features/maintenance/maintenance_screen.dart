@@ -396,7 +396,7 @@ class _MaintenanceScreenState extends ConsumerState<MaintenanceScreen> with Sing
                     value: 'preset',
                     child: Row(
                       children: [
-                        const Icon(Icons.auto_awesome, size: 18, color: AppColors.accent),
+                        const Icon(Icons.psychology_alt_outlined, size: 18, color: AppColors.accent),
                         const SizedBox(width: 8),
                         Flexible(child: Text(
                           l10n.muatStandarPabrik(active.type.getLocalizedLabel(context)),
@@ -451,7 +451,7 @@ class _MaintenanceScreenState extends ConsumerState<MaintenanceScreen> with Sing
                             onPressed: () {
                               ref.read(maintenanceSchedulesProvider.notifier).loadPresetsForVehicle(active, l10n);
                             },
-                            icon: const Icon(Icons.auto_awesome, size: 16),
+                            icon: const Icon(Icons.psychology_alt_outlined, size: 16),
                             label: Text(l10n.muatStandarPabrik(active.type.getLocalizedLabel(context))),
                           ),
                         ),

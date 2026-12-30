@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:garagego/l10n/app_localizations.dart';
 import 'package:go_router/go_router.dart';
-import '../../core/constants/app_colors.dart';
-import '../../core/ui/app_icon.dart';
-import '../../core/ui/glass_bar.dart';
+
+import '../../core/ui/branded_bottom_nav.dart';
 
 class NavigationShell extends StatelessWidget {
   final StatefulNavigationShell navigationShell;
@@ -11,6 +11,7 @@ class NavigationShell extends StatelessWidget {
   const NavigationShell({super.key, required this.navigationShell});
 
   void _onTap(int index) {
+    HapticFeedback.selectionClick();
     navigationShell.goBranch(
       index,
       initialLocation: index == navigationShell.currentIndex,
@@ -20,51 +21,44 @@ class NavigationShell extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    final isDark = Theme.of(context).brightness == Brightness.dark;
-    final navSurface = isDark ? AppColors.bgSurface : AppColors.bgLightSurface;
 
     return Scaffold(
-      extendBody: true,
+      extendBody: false,
       body: navigationShell,
-      bottomNavigationBar: GlassBar(
-        borderSide: BarBorderSide.top,
-        color: navSurface,
-        opacity: 0.82,
-        blurSigma: 20,
-        child: NavigationBar(
-          backgroundColor: Colors.transparent,
-          surfaceTintColor: Colors.transparent,
-          elevation: 0,
-          selectedIndex: navigationShell.currentIndex,
-          onDestinationSelected: _onTap,
-          destinations: [
-            NavigationDestination(
-              icon: const AppIcon('nav_garage'),
-              selectedIcon: const AppIcon('nav_garage_active'),
-              label: l10n.navGarage,
-            ),
-            NavigationDestination(
-              icon: const AppIcon('nav_service'),
-              selectedIcon: const AppIcon('nav_service_active'),
-              label: l10n.navMaintenance,
-            ),
-            NavigationDestination(
-              icon: const AppIcon('nav_fuel'),
-              selectedIcon: const AppIcon('nav_fuel_active'),
-              label: l10n.navFuel,
-            ),
-            NavigationDestination(
-              icon: const AppIcon('nav_glovebox'),
-              selectedIcon: const AppIcon('nav_glovebox_active'),
-              label: l10n.navGlovebox,
-            ),
-            NavigationDestination(
-              icon: const Icon(Icons.settings_outlined),
-              selectedIcon: const Icon(Icons.settings),
-              label: l10n.navSettings,
-            ),
-          ],
-        ),
+      bottomNavigationBar: BrandedBottomNav(
+        currentIndex: navigationShell.currentIndex,
+        onTap: _onTap,
+        style: NavSurfaceStyle.solidBrand,
+        brandColor: const Color(0xFF1E293B),
+        activePillColor: const Color(0xFFF59E0B),
+        activeContentColor: const Color(0xFF0F172A),
+        items: [
+          BrandedNavItem(
+            icon: Icons.garage_outlined,
+            activeIcon: Icons.garage_rounded,
+            label: l10n.navGarage,
+          ),
+          BrandedNavItem(
+            icon: Icons.build_outlined,
+            activeIcon: Icons.build_rounded,
+            label: l10n.navMaintenance,
+          ),
+          BrandedNavItem(
+            icon: Icons.local_gas_station_outlined,
+            activeIcon: Icons.local_gas_station_rounded,
+            label: l10n.navFuel,
+          ),
+          BrandedNavItem(
+            icon: Icons.folder_outlined,
+            activeIcon: Icons.folder_rounded,
+            label: l10n.navGlovebox,
+          ),
+          BrandedNavItem(
+            icon: Icons.settings_outlined,
+            activeIcon: Icons.settings_rounded,
+            label: l10n.navSettings,
+          ),
+        ],
       ),
     );
   }

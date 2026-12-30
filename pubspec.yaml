@@ -2,7 +2,7 @@ name: garagego
 description: "GarageGo — Vehicle & Fleet Garage Manager: Kelola servis, ganti oli, konsumsi BBM, dan pajak STNK mobil & motor secara offline."
 publish_to: 'none'
 
-version: 1.8.4+43
+version: 1.9.0+45
 environment:
   sdk: ^3.12.2
 
@@ -42,6 +42,11 @@ dev_dependencies:
 flutter:
   generate: true
   uses-material-design: true
+
+  fonts:
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans.ttf
   assets:
     - assets/mascot/
     - assets/icon/
